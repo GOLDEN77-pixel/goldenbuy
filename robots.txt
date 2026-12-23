@@ -1,0 +1,27 @@
+# 골든Buy — https://goldenbuy.vercel.app/
+User-agent: *
+Allow: /
+
+# AI 검색·인용 봇 (GEO 목적상 허용 — 차단하지 않음)
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Perplexity-User
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Claude-User
+Allow: /
+User-agent: Google-Extended
+Allow: /
+User-agent: Applebot-Extended
+Allow: /
+User-agent: Amazonbot
+Allow: /
+
+Sitemap: https://goldenbuy.vercel.app/sitemap.xml
