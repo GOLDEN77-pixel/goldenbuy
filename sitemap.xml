@@ -7,6 +7,11 @@
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
+      <image:loc>https://goldenbuy.vercel.app/img/05-travel-floresta-pool.webp</image:loc>
+      <image:title>가평 플로레스타키즈풀빌라&amp;글램핑</image:title>
+      <image:caption>특가 · ₩349,000</image:caption>
+    </image:image>
+    <image:image>
       <image:loc>https://goldenbuy.vercel.app/img/03-watch-galaxy-watch8.webp</image:loc>
       <image:title>삼성전자 갤럭시워치 8 스마트워치 SM-L320N, 실버, 40mm, 블루투스</image:title>
       <image:caption>10% 할인 · ₩377,100</image:caption>
