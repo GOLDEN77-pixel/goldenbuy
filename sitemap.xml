@@ -3,9 +3,14 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://goldenbuy.vercel.app/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://goldenbuy.vercel.app/img/01-washer-samsung-wa16cg6441by.webp</image:loc>
+      <image:title>삼성전자 그랑데 통버블 세탁기 16kg 방문설치, WA16CG6441BY, 라벤더그레이</image:title>
+      <image:caption>28% 할인 · ₩419,020</image:caption>
+    </image:image>
     <image:image>
       <image:loc>https://goldenbuy.vercel.app/img/05-travel-floresta-pool.webp</image:loc>
       <image:title>가평 플로레스타키즈풀빌라&amp;글램핑</image:title>
@@ -249,7 +254,7 @@
   </url>
   <url>
     <loc>https://goldenbuy.vercel.app/media-kit</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
