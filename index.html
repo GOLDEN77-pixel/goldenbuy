@@ -1067,13 +1067,13 @@
 
       <div class="chip-row" id="filterChips" role="tablist" aria-label="플랫폼·카테고리 필터">
         <button class="fchip active" type="button" data-filter="all">전체</button>
+        <button class="fchip" type="button" data-filter="travel">🏨 숙소</button>
         <button class="fchip" type="button" data-filter="pick">⭐ 골든 PICK</button>
         <button class="fchip" type="button" data-filter="coupang">🟠 쿠팡</button>
         <button class="fchip" type="button" data-filter="ably">🩷 에이블리</button>
         <button class="fchip" type="button" data-filter="appliance">💻 가전/디지털</button>
         <button class="fchip" type="button" data-filter="home">🏠 홈/가구/생활</button>
         <button class="fchip" type="button" data-filter="fashion">👗 패션/뷰티</button>
-        <button class="fchip" type="button" data-filter="travel">✈️ 여행·숙박</button>
       </div>
     </div>
   </header>
@@ -1088,6 +1088,7 @@
       <p>정가 부풀리기 없는 실제 할인 상품만 매일 선별해 모아둡니다.</p>
 
       <div class="chips" id="quickChips">
+        <button class="chip" type="button" data-q="풀빌라">풀빌라</button>
         <button class="chip" type="button" data-q="전기매트">전기매트</button>
         <button class="chip" type="button" data-q="에어프라이어">에어프라이어</button>
         <button class="chip" type="button" data-q="공기청정기">공기청정기</button>
@@ -2092,10 +2093,10 @@ const HAS_BACKEND = (typeof window !== "undefined") && window.initialData != nul
 const LS_WISH = "gb_wish:";
 const LS_CLICK = "gb_click:";
 
-const GROUP_LABEL = { appliance: "가전/디지털", home: "홈/가구/생활", fashion: "패션/뷰티", travel: "여행·숙박" };
+const GROUP_LABEL = { appliance: "가전/디지털", home: "홈/가구/생활", fashion: "패션/뷰티", travel: "숙소" };
 const FILTER_LABEL = {
-  all: "전체", pick: "골든 PICK", coupang: "쿠팡", ably: "에이블리",
-  appliance: "가전/디지털", home: "홈/가구/생활", fashion: "패션/뷰티", travel: "여행·숙박"
+  all: "전체", travel: "숙소", pick: "골든 PICK", coupang: "쿠팡", ably: "에이블리",
+  appliance: "가전/디지털", home: "홈/가구/생활", fashion: "패션/뷰티"
 };
 const PRICE_LABEL = { all: "가격 전체", lt5: "5만 미만", mid: "5~15만", gte15: "15만 이상" };
 const SORT_LABEL = {
@@ -2458,7 +2459,7 @@ function renderGrid() {
     appliance: "💻 가전/디지털 특가",
     home: "🏠 홈/가구/생활 특가",
     fashion: "👗 패션/뷰티 특가",
-    travel: "✈️ 여행·숙박 특가"
+    travel: "🏨 쿠팡 트래블 추천 숙소"
   };
   const q = state.query.trim();
   sectionTitleEl.textContent = q ? '🔍 "' + q + '" 검색 결과' : (baseTitles[state.filter] || "상품 목록");
