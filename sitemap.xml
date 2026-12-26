@@ -7,6 +7,16 @@
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
+      <image:loc>https://goldenbuy.vercel.app/img/02-phone-iphone18pro-silver.webp</image:loc>
+      <image:title>애플 아이폰 18 프로 자급제 512GB, 실버 (MJRV4KH/A)</image:title>
+      <image:caption>5% 할인 · ₩2,175,500</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://goldenbuy.vercel.app/img/01-phone-galaxy-s26.webp</image:loc>
+      <image:title>삼성 공식 갤럭시 S26 256GB 자급제 SM-S942N</image:title>
+      <image:caption>2% 할인 · ₩1,369,980</image:caption>
+    </image:image>
+    <image:image>
       <image:loc>https://goldenbuy.vercel.app/img/01-fridge-samsung-rs84dg5002m9.webp</image:loc>
       <image:title>삼성전자 852L 2도어 양문형 냉장고 방문설치, RS84DG5002M9</image:title>
       <image:caption>34% 할인 · ₩1,131,600</image:caption>
