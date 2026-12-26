@@ -3,9 +3,14 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://goldenbuy.vercel.app/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://goldenbuy.vercel.app/img/01-fridge-samsung-rs84dg5002m9.webp</image:loc>
+      <image:title>삼성전자 852L 2도어 양문형 냉장고 방문설치, RS84DG5002M9</image:title>
+      <image:caption>34% 할인 · ₩1,131,600</image:caption>
+    </image:image>
     <image:image>
       <image:loc>https://goldenbuy.vercel.app/img/03-monitor-samsung-m5-ls32dm501.webp</image:loc>
       <image:title>삼성 스마트 32인치 M5 IPTV 삼탠바이미 TV 모니터 패키지 FHD 이동식 스탠드, 81cm, LS32DM501EKXKR</image:title>
@@ -269,7 +274,7 @@
   </url>
   <url>
     <loc>https://goldenbuy.vercel.app/media-kit</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
