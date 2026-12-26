@@ -7,6 +7,11 @@
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
+      <image:loc>https://goldenbuy.vercel.app/img/03-heatmat-pulio-t002.webp</image:loc>
+      <image:title>풀리오 프리미엄 마사지 온열 매트, T002, 본품</image:title>
+      <image:caption>46% 할인 · ₩315,400</image:caption>
+    </image:image>
+    <image:image>
       <image:loc>https://goldenbuy.vercel.app/img/08-travel-anatolia-gampo-pool.webp</image:loc>
       <image:title>아나톨리아풀빌라 (경주 감포) — 전 객실 실내 오션뷰 개인 풀장</image:title>
       <image:caption>특가 · ₩250,000</image:caption>
