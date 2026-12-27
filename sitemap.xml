@@ -3,9 +3,14 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://goldenbuy.vercel.app/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://goldenbuy.vercel.app/img/01-tv-lg-55qned65bea.webp</image:loc>
+      <image:title>LG전자 4K UHD Mini LED QNED AI TV, 55QNED65BEA, 방문설치, 스탠드형, 138cm(55인치)</image:title>
+      <image:caption>25% 할인 · ₩1,190,000</image:caption>
+    </image:image>
     <image:image>
       <image:loc>https://goldenbuy.vercel.app/img/03-heatmat-pulio-t002.webp</image:loc>
       <image:title>풀리오 프리미엄 마사지 온열 매트, T002, 본품</image:title>
@@ -304,7 +309,7 @@
   </url>
   <url>
     <loc>https://goldenbuy.vercel.app/media-kit</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
