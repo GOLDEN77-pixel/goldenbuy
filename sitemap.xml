@@ -3,9 +3,14 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://goldenbuy.vercel.app/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://goldenbuy.vercel.app/img/12-travel-paradise-busan.webp</image:loc>
+      <image:title>파라다이스 호텔 부산 — 부산 해운대 5성 · 씨메르 야외 온천풀 오션뷰</image:title>
+      <image:caption>특가 · ₩249,018</image:caption>
+    </image:image>
     <image:image>
       <image:loc>https://goldenbuy.vercel.app/img/03-ricecooker-pocen-pnr-c1200.webp</image:loc>
       <image:title>포첸 5분 누룽지 가마솥 압력밥솥 1.2L 나무풀세트, PNR-C1200, 1~2인용</image:title>
@@ -349,7 +354,7 @@
   </url>
   <url>
     <loc>https://goldenbuy.vercel.app/media-kit</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
