@@ -7,6 +7,11 @@
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
+      <image:loc>https://goldenbuy.vercel.app/img/02-toothbrush-philips-hx4031.webp</image:loc>
+      <image:title>필립스 소닉케어 3100 시리즈 전동칫솔, HX4031/21, 화이트, 1개</image:title>
+      <image:caption>31% 할인 · ₩54,900</image:caption>
+    </image:image>
+    <image:image>
       <image:loc>https://goldenbuy.vercel.app/img/11-travel-dain-oceano-jeju.webp</image:loc>
       <image:title>다인오세아노호텔 — 제주 애월 오션뷰 · 4계절 미온수 루프탑 인피니티풀 · 전 객실 스파</image:title>
       <image:caption>특가 · ₩352,240</image:caption>
