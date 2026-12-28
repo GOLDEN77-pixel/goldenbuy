@@ -3,9 +3,14 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://goldenbuy.vercel.app/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://goldenbuy.vercel.app/img/01-earbuds-qcy-ht08-white.webp</image:loc>
+      <image:title>QCY 멜로버즈 프로 플러스 블루투스 이어폰, QCY HT08 Hi-Res, 화이트</image:title>
+      <image:caption>75% 할인 · ₩35,790</image:caption>
+    </image:image>
     <image:image>
       <image:loc>https://goldenbuy.vercel.app/img/03-eyemassager-duplex-dp-em70.webp</image:loc>
       <image:title>듀플렉스 쎄라아이 무선 온열 눈마사지기, DP-EM70, BLACK</image:title>
@@ -329,7 +334,7 @@
   </url>
   <url>
     <loc>https://goldenbuy.vercel.app/media-kit</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
