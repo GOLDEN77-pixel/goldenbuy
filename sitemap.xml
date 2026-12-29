@@ -7,6 +7,11 @@
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
+      <image:loc>https://goldenbuy.vercel.app/img/14-travel-shilla-jeju.webp</image:loc>
+      <image:title>제주신라호텔 — 제주 중문 5성 · 사계절 온수풀 · 오션뷰 자쿠지</image:title>
+      <image:caption>특가 · ₩325,221</image:caption>
+    </image:image>
+    <image:image>
       <image:loc>https://goldenbuy.vercel.app/img/02-powerbank-bova-va115.webp</image:loc>
       <image:title>보바 그립 미니 고속충전 보조배터리 10000mAh, VA-115, 아이보리</image:title>
       <image:caption>70% 할인 · ₩34,900</image:caption>
