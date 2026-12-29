@@ -7,6 +7,11 @@
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
+      <image:loc>https://goldenbuy.vercel.app/img/02-powerbank-bova-va115.webp</image:loc>
+      <image:title>보바 그립 미니 고속충전 보조배터리 10000mAh, VA-115, 아이보리</image:title>
+      <image:caption>70% 할인 · ₩34,900</image:caption>
+    </image:image>
+    <image:image>
       <image:loc>https://goldenbuy.vercel.app/img/13-travel-cassia-sokcho.webp</image:loc>
       <image:title>프리미엄 카시아속초 — 속초 대포항 오션뷰 · 동절기 인피니티풀 · 전 객실 바다 전망</image:title>
       <image:caption>10% 할인 · ₩287,100</image:caption>
