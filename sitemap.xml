@@ -7,6 +7,11 @@
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
+      <image:loc>https://goldenbuy.vercel.app/img/02-laptop-macbook-neo-a18pro.webp</image:loc>
+      <image:title>Apple 맥북 네오 A18 Pro칩, 블러시, 256GB, 8GB, MAC OS, MHFH4KH/A, 한글</image:title>
+      <image:caption>8% 할인 · ₩1,094,800</image:caption>
+    </image:image>
+    <image:image>
       <image:loc>https://goldenbuy.vercel.app/img/15-travel-haibai-gijang.webp</image:loc>
       <image:title>하이바이풀빌라 — 부산 기장 300평 야외수영장 · 객실 개인 온수풀 4×6m · 월풀 스파</image:title>
       <image:caption>특가 · ₩350,000</image:caption>
