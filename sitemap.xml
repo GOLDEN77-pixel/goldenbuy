@@ -3,9 +3,14 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://goldenbuy.vercel.app/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://goldenbuy.vercel.app/img/01-earbuds-blauwolf-blp-oe383k.webp</image:loc>
+      <image:title>블라우풍트 AAC ENC 노이즈 캔슬링 오픈 귀걸이형 HI-FI 5.4 블루투스 이어폰 BLP-OE383K, 블랙, 37시간</image:title>
+      <image:caption>77% 할인 · ₩59,660</image:caption>
+    </image:image>
     <image:image>
       <image:loc>https://goldenbuy.vercel.app/img/03-toothbrush-sterilizer-utorex-utq3000w.webp</image:loc>
       <image:title>유토렉스 칫솔 살균기 건조기 가정용 양문형 스탠드 면도기 거치, UTQ-3000W, 화이트</image:title>
@@ -379,7 +384,7 @@
   </url>
   <url>
     <loc>https://goldenbuy.vercel.app/media-kit</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
