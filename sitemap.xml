@@ -3,9 +3,14 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://goldenbuy.vercel.app/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://goldenbuy.vercel.app/img/01-laptop-acer-swift-air-14.webp</image:loc>
+      <image:title>에이서 2026 스위프트 에어 14 코어5 코어 시리즈3, Frost Blue, SFA14-I31-51KF, 512GB, 12GB, WIN11 Home</image:title>
+      <image:caption>16% 할인 · ₩919,000</image:caption>
+    </image:image>
     <image:image>
       <image:loc>https://goldenbuy.vercel.app/img/03-dryer-samsung-dv21dg8200bw.webp</image:loc>
       <image:title>삼성전자 AI 건조기 21kg 방문설치, DV21DG8200BW, 화이트</image:title>
@@ -404,7 +409,7 @@
   </url>
   <url>
     <loc>https://goldenbuy.vercel.app/media-kit</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
