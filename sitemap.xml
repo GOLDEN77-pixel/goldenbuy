@@ -3,9 +3,14 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://goldenbuy.vercel.app/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://goldenbuy.vercel.app/img/01-tablet-galaxy-tab-s10-lite.webp</image:loc>
+      <image:title>삼성전자 갤럭시탭 S10 Lite SM-X400 / SM-X406, Wi-Fi, 128GB, 가성비 그레이</image:title>
+      <image:caption>9% 할인 · ₩542,410</image:caption>
+    </image:image>
     <image:image>
       <image:loc>https://goldenbuy.vercel.app/img/02-tv-lg-standbyme2max-32lx6bega.webp</image:loc>
       <image:title>LG전자 4K UHD LED 스탠바이미 2 Max TV, 32LX6BEGA, 방문설치, 스탠드형, 80cm(32인치)</image:title>
@@ -401,15 +406,10 @@
       <image:title>홈플래닛 초음파 가습기 4L 대용량</image:title>
       <image:caption>특가 · ₩23,690</image:caption>
     </image:image>
-    <image:image>
-      <image:loc>https://goldenbuy.vercel.app/img/02-heat-seat-hanil.webp</image:loc>
-      <image:title>한일의료기 황토 전기방석 45×45cm</image:title>
-      <image:caption>특가 · ₩15,710</image:caption>
-    </image:image>
   </url>
   <url>
     <loc>https://goldenbuy.vercel.app/media-kit</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
