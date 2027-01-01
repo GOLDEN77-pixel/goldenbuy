@@ -7,6 +7,11 @@
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
+      <image:loc>https://goldenbuy.vercel.app/img/03-laptop-lenovo-loq-15ahp11.webp</image:loc>
+      <image:title>레노버 2026 LOQ 15AHP11 라이젠7 라이젠 200 시리즈 지포스 RTX 5060, Luna Grey, 83TN000JKR, 512GB, 16GB, Free DOS(윈도우 미설치)</image:title>
+      <image:caption>특가 · ₩1,999,000</image:caption>
+    </image:image>
+    <image:image>
       <image:loc>https://goldenbuy.vercel.app/img/01-tv-lg-50ua7500kna.webp</image:loc>
       <image:title>LG전자 4K UHD 울트라 HD TV, 125cm(50인치), 50UA7500KNA, 벽걸이형, 방문설치</image:title>
       <image:caption>31% 할인 · ₩742,600</image:caption>
@@ -400,11 +405,6 @@
       <image:loc>https://goldenbuy.vercel.app/img/01-herringbone-coat.webp</image:loc>
       <image:title>[지브] 울70% 헤링본 오버핏 핸드메이드 코트 - 2col</image:title>
       <image:caption>특가 · ₩96,700</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://goldenbuy.vercel.app/img/01-car-vacuum-mistyco.webp</image:loc>
-      <image:title>미스티코 차량용 무선 청소기 BASIC</image:title>
-      <image:caption>특가 · ₩26,630</image:caption>
     </image:image>
   </url>
   <url>
