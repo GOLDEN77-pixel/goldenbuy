@@ -7,6 +7,11 @@
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
+      <image:loc>https://goldenbuy.vercel.app/img/18-travel-prince-park-tower-tokyo.webp</image:loc>
+      <image:title>더 프린스 파크 타워 도쿄 — 도쿄타워 뷰 5성 호텔 · 시바공원 옆</image:title>
+      <image:caption>특가 · ₩634,726</image:caption>
+    </image:image>
+    <image:image>
       <image:loc>https://goldenbuy.vercel.app/img/02-laptop-hp-victus15-fa2107tx.webp</image:loc>
       <image:title>HP 2026 빅터스 15 코어i5 인텔 13세대 지포스 RTX 3050, MicaSilver, 512GB, 8GB, Free DOS(윈도우 미설치), 15-fa2107TX</image:title>
       <image:caption>10% 할인 · ₩1,259,000</image:caption>
@@ -400,11 +405,6 @@
       <image:loc>https://goldenbuy.vercel.app/img/02-light-short-padding.webp</image:loc>
       <image:title>[유아] 4컬러 하이넥 후드 경량 숏 패딩 (스카이블루/블랙 등)</image:title>
       <image:caption>30% 할인 · ₩36,400</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://goldenbuy.vercel.app/img/ably-cargo-pants.webp</image:loc>
-      <image:title>[슬로우앤드] made. 도어 워싱코튼 카고팬츠 (숏/베이직/롱) (기모추가/무료배송)</image:title>
-      <image:caption>19% 할인 · ₩35,530</image:caption>
     </image:image>
   </url>
   <url>
