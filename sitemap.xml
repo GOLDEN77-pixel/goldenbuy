@@ -7,6 +7,11 @@
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
+      <image:loc>https://goldenbuy.vercel.app/img/03-airpurifier-xiaomi-m17sc.webp</image:loc>
+      <image:title>샤오미 스마트 공기청정기4 라이트 43㎡, AC-M17-SC</image:title>
+      <image:caption>36% 할인 · ₩157,000</image:caption>
+    </image:image>
+    <image:image>
       <image:loc>https://goldenbuy.vercel.app/img/18-travel-prince-park-tower-tokyo.webp</image:loc>
       <image:title>더 프린스 파크 타워 도쿄 — 도쿄타워 뷰 5성 호텔 · 시바공원 옆</image:title>
       <image:caption>특가 · ₩634,726</image:caption>
@@ -400,11 +405,6 @@
       <image:loc>https://goldenbuy.vercel.app/img/03-desk-fitcher-e1plus.webp</image:loc>
       <image:title>핏쳐 E1 PLUS 전동식 모션데스크 1600mm 커스터마이징</image:title>
       <image:caption>17% 할인 · ₩296,500</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://goldenbuy.vercel.app/img/02-light-short-padding.webp</image:loc>
-      <image:title>[유아] 4컬러 하이넥 후드 경량 숏 패딩 (스카이블루/블랙 등)</image:title>
-      <image:caption>30% 할인 · ₩36,400</image:caption>
     </image:image>
   </url>
   <url>
