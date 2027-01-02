@@ -3,9 +3,14 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://goldenbuy.vercel.app/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://goldenbuy.vercel.app/img/01-robotvac-roborock-s9maxv-ultra.webp</image:loc>
+      <image:title>로보락 로봇청소기 S9 MaxV Ultra(S90VER+EWFD32HRR), 화이트</image:title>
+      <image:caption>40% 할인 · ₩1,090,000</image:caption>
+    </image:image>
     <image:image>
       <image:loc>https://goldenbuy.vercel.app/img/03-laptop-lenovo-loq-15ahp11.webp</image:loc>
       <image:title>레노버 2026 LOQ 15AHP11 라이젠7 라이젠 200 시리즈 지포스 RTX 5060, Luna Grey, 83TN000JKR, 512GB, 16GB, Free DOS(윈도우 미설치)</image:title>
@@ -401,15 +406,10 @@
       <image:title>[육육걸즈] 슬릿 세미와이드 부츠컷 팬츠 (피치기모 S~2XL)</image:title>
       <image:caption>10% 할인 · ₩22,500</image:caption>
     </image:image>
-    <image:image>
-      <image:loc>https://goldenbuy.vercel.app/img/01-herringbone-coat.webp</image:loc>
-      <image:title>[지브] 울70% 헤링본 오버핏 핸드메이드 코트 - 2col</image:title>
-      <image:caption>특가 · ₩96,700</image:caption>
-    </image:image>
   </url>
   <url>
     <loc>https://goldenbuy.vercel.app/media-kit</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
